@@ -1,0 +1,14 @@
+{
+  "name": "Game Music Manager",
+  "author": "Saad Alareqi",
+  "version": "1.8.0",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "audio"
+    ],
+    "description": "Play theme songs on your game pages",
+    "image": "https://raw.githubusercontent.com/MegalonVII/GameMusicManager/main/assets/publish_image.png"
+  }
+}
